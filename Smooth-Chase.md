@@ -10,7 +10,7 @@
 |direction|Required|
 
 ## Description
-The [`colorsFromPalette`](https://animatedledstrip.github.io/AnimatedLEDStripKotlinPi/animatedledstrip-kotlin-pi/animatedledstrip.leds/colors-from-palette.html) function is used to create a collection of colors for the strip:
+The [`colorsFromPalette`](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.leds/colors-from-palette.html) function is used to create a collection of colors for the strip:
 *The palette colors are spread out along the strip at approximately equal
 intervals. All pixels between these 'pure' pixels are a blend of the
 colors of the two nearest pure pixels. The blend ratio is determined by the
