@@ -14,4 +14,4 @@
 Similar to [Multi-Pixel Run](Multi-Pixel-Run) but LEDs do not revert back to their original color.
 
 ## [Animation Signature](Animation-Signatures)
-![Multi-Pixel Run to Color Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStripKotlinPi/blob/master/animation-signatures/multi_pixel_run_to_color.png)
+![Multi-Pixel Run to Color Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/multi_pixel_run_to_color.png)
