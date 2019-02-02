@@ -9,5 +9,5 @@ There are two important classes in the library: `AnimatedLEDStrip` and `Animated
 ### [AnimatedLEDStrip](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.leds/-animated-l-e-d-strip/index.html)
 This is similar to `AnimatedLEDStripNonConcurrent`, but with concurrency added. This is the main focus of development in the library at this time. Most new animations are added here. Concurrency adds many more possibilities for animations and allows multiple animations to be run in parallel on the same strip. The Pixel Marathon and Stack Overflow animations would not be possible without concurrency.
 
-### [AnimatedLEDStripNonConcurrent](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.leds/-animated-l-e-d-strip-asynchronous/index.html)
+### [AnimatedLEDStripNonConcurrent](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.leds/-animated-l-e-d-strip-non-concurrent/index.html)
 The `AnimatedLEDStripNonConcurrent` class is essentially a port of the original C++ AnimatedLEDStrip class. Not all animations are supported by the `AnimatedLEDStripNonConcurrent` class, supported animations are marked with ![AnimatedLEDStripNonConcurrent Supported](https://img.shields.io/badge/AnimatedLEDStripNonConcurrent-supported-green.svg).
