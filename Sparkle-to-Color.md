@@ -14,4 +14,4 @@ original color after the sparkle. A separate thread is created for each
 pixel. Each thread waits for 0-5 seconds before sparkling its pixel.
 
 ## [Animation Signature](Animation-Signatures)
-![Sparkle to Color Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStripKotlinPi/blob/master/animation-signatures/sparkle_to_color.png)
+![Sparkle to Color Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/sparkle_to_color.png)
