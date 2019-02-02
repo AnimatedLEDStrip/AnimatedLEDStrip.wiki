@@ -10,4 +10,4 @@
 |direction|Required|
 
 ## [Animation Signature](Animation-Signatures)
-![Stack Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStripKotlinPi/blob/master/animation-signatures/stack.png)
+![Stack Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/stack.png)
