@@ -26,4 +26,4 @@ The index is found with `(i + a) % s`, where `i` is the pixel index, `a` is the
 offset for this iteration and `s` is the number of pixels in the strip.
 
 ## [Animation Signature](Animation-Signatures)
-![Smooth Chase Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStripKotlinPi/blob/master/animation-signatures/smooth_chase.png)
+![Smooth Chase Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/smooth_chase.png)
