@@ -1,7 +1,7 @@
-# AnimatedLEDStrip for Raspberry Pis
+# AnimatedLEDStrip
 
 ## History
-The AnimatedLEDStrip project started as a project for the Software Design class at St. Olaf College in spring 2018. Originally, it was a [C++ library for Arduinos](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip) that expanded on the well-known [FastLED](https://github.com/FastLED/FastLED) library. That fall, the project was ported to Kotlin and Raspberry Pis, this time expanding upon the [diozero-ws281x-java](https://github.com/mattjlewis/diozero) library.
+The AnimatedLEDStrip project started as a project for the Software Design class at St. Olaf College in spring 2018. Originally, it was a [C++ library for Arduinos](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip) that expanded on the well-known [FastLED](https://github.com/FastLED/FastLED) library. That fall, the project was ported to Kotlin and expanded to support multiple platforms.
 
 ## Overview
 There are two important classes in the library: `AnimatedLEDStrip` and `AnimatedLEDStripNonConcurrent`.
