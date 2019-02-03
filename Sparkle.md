@@ -13,3 +13,6 @@ Each LED is changed to `color1` for `delay` milliseconds before reverting
 to its original color. A separate thread is created for each pixel. Each
 thread saves its pixel's original color, then waits for 0-5 seconds
 before sparkling its pixel.
+
+## [Animation Signature](Animation-Signatures)
+![Bounce Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/sparkle.png)
