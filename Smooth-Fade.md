@@ -13,4 +13,4 @@
 Like a [Smooth Chase](Smooth-Chase) animation, but the whole strip is the same color while fading through the palette.
 
 ## [Animation Signature](Animation-Signatures)
-![Bounce Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/smooth_fade.png)
+![Smooth Fade Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/smooth_fade.png)
