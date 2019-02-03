@@ -11,3 +11,6 @@
 
 ## Description
 Similar to [Bounce to Color](Bounce-to-Color) but the ends fade to `color2` after being set to `color1`.
+
+## [Animation Signature](Animation-Signatures)
+![Bounce Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/bounce.png)
