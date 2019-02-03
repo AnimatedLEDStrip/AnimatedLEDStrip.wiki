@@ -15,4 +15,4 @@ thread saves its pixel's original color, then waits for 0-5 seconds
 before sparkling its pixel.
 
 ## [Animation Signature](Animation-Signatures)
-![Bounce Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/sparkle.png)
+![Sparkle Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/sparkle.png)
