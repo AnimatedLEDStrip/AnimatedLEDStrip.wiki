@@ -12,3 +12,6 @@
 
 ## Description
 The strip is set to `color2`, then a pixel 'runs' along the strip. Similar to [Multi-Pixel Run](Multi-Pixel-Run) but with only one pixel.
+
+## [Animation Signature](Animation-Signatures)
+![Bounce Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/pixel_run.png)
