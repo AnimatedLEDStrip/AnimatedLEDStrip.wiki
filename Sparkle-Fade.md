@@ -11,3 +11,6 @@
 
 ## Description
 Similar to [Sparkle](Sparkle) but pixels fade back to `color2`.
+
+## [Animation Signature](Animation-Signatures)
+![Sparkle Fade Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/sparkle_fade.png)
