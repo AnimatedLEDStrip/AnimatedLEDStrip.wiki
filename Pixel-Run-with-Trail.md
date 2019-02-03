@@ -13,3 +13,6 @@
 ## Description
 Like a [Pixel Run](Pixel-Run) animation, but the 'running' pixel has a trail behind it where the pixels fade from 
 `color1` to `color2` over ~20 iterations.
+
+## [Animation Signature](Animation-Signatures)
+![Bounce Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/pixel_run_with_trail.png)
