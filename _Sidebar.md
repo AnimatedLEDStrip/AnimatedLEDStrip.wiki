@@ -18,5 +18,6 @@
   - [Stack Overflow](Stack-Overflow)
   - [Wipe](Wipe)
 - [Repetitive Animations vs Non-Repetitive Animations](Repetitive-vs-NonRepetitive)
+- [ColorContainers](Using-ColorContainers)
 - [Animation Signatures](Animation-Signatures)
 - [Emulation](Emulation)
