@@ -11,3 +11,6 @@
 ## Description
 Pixel 'bounces' back and forth, leaving behind a pixel set to `color1` at each end like [Stack](Stack), eventually 
 ending in the middle.
+
+## [Animation Signature](Animation-Signatures)
+![Bounce to Color Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/bounce_to_color.png)
