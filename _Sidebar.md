@@ -1,5 +1,6 @@
 - [Home](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/wiki)
 - [Running an Animation](Running-an-Animation)
+- [ColorContainers](Using-ColorContainers)
 - **Animations**
   - [Alternate](Alternate)
   - [Bounce](Bounce)
@@ -18,6 +19,5 @@
   - [Stack Overflow](Stack-Overflow)
   - [Wipe](Wipe)
 - [Repetitive Animations vs Non-Repetitive Animations](Repetitive-vs-NonRepetitive)
-- [ColorContainers](Using-ColorContainers)
 - [Animation Signatures](Animation-Signatures)
 - [Emulation](Emulation)
