@@ -1,5 +1,5 @@
 ## Non-Repetitive (![Non-Repetitive](https://img.shields.io/badge/%20-non%20repetitive-lightgrey.svg))
-Some animations are tagged with a [`@NonRepetitive`](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.leds/-non-repetitive/index.html) annotation. This denotes that it doesn't make sense to run the animation more than once without another animation running in between. Examples of this are:
+Some animations are tagged with a [`@NonRepetitive`](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.animationutils/-non-repetitive/index.html) annotation. This denotes that it doesn't make sense to run the animation more than once without another animation running in between. Examples of this are:
 - [Stack](Stack)
 - [Wipe](Wipe)
 - "__ to Color"-type animations:
