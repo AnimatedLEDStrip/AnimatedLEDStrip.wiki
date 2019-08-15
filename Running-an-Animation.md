@@ -11,19 +11,29 @@ leds.run(animation)
 ## [AnimationData](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.animationutils/-animation-data/index.html)
 ### Animation Parameters
 The `AnimationData` class holds information about the animation that will be run including parameters such as
-color, direction, etc. See individual animation pages for details on which parameters are required, optional, or not used for that animation. The parameters it holds are:
-- `animation: Animation` - **(required)** The animation that will be run. See the [`Animation`](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.animationutils/-animation/index.html) enum for options.
-- `color1: ColorContainer` - The first color.
-- `color2: ColorContainer` - The second color.
-- `color3: ColorContainer` - The third color.
-- `color4: ColorContainer` - The fourth color.
-- `color5: ColorContainer` - The fifth color.
-- `colorList: List<ColorContainer>` - A list of `ColorContainer`s.
-- `continuous: Boolean` - Specifies if an animation will run endlessly until stopped (default = `true`)
-- `delay: Int` - The delay time (in milliseconds) to be used in the animation. Usage is animation-dependent but is usually used as the delay between iterations of a loop in the animation.
-- `delayMod: Double` - A multiplier that will change the `delay` value. Useful if you don't know what an animation's default delay is but want it to run at a different speed (i.e. 0.5, 2.0, etc.).
-- `direction: Direction` - The 'direction' the animation should run. Options are `Direction.FORWARD` (moving away from the signal source) and `Direction.BACKWARD` (moving towards the signal source).
-- `spacing: Int` - The spacing used in the animation. Typically the spacing between lit LEDs, such as with the [Multi-Pixel Run](Multi-Pixel-Run)-type animations.
+color, direction, etc. See individual animation pages for details on which parameters are required, optional, or not used for that animation.
+#### Animation: `Animation` (required)
+The animation that will be run. See the [`Animation`](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.animationutils/-animation/index.html) enum for options.
+
+#### Color: `MutableList<ColorContainerInterface>`
+A list of the `ColorContainer`s used in the animation.
+
+#### Continuous: `Boolean`
+Specifies if an animation will run endlessly until stopped (default = `true`)
+
+#### Delay
+The delay to be used in the animation. Usage is animation-dependent but is usually used as the delay between iterations of a loop in the animation.
+
+There are three levels of control for delays:
+- For basic control, you can use the `speed: AnimationSpeed` parameter. Speed can be set to `SLOW`, `DEFAULT` or `FAST`, which are 1/2, 1 or 2 times the normal speed, respectively, using the `AnimationSpeed` enum.
+- For a little more control, use the `delayMod: Double` parameter. This allows you to set a multiplier for the default speed of the animation.
+- For fine control, use the `delay: Long` parameter. The exact delay in milliseconds can be set.
+
+#### Direction: `Direction`
+The 'direction' the animation should run. Options are `Direction.FORWARD` (moving away from the signal source) and `Direction.BACKWARD` (moving towards the signal source).
+
+#### Spacing: `Int`
+The spacing used in the animation. Typically the spacing between lit LEDs, such as with the [Multi-Pixel Run](Multi-Pixel-Run)-type animations.
 
 ### Creating an AnimationData instance
 An AnimationData instance is created with `AnimationData()`. After creation, you can modify the values stored in the instance before running its animation. This can be done in one of two ways:
@@ -40,9 +50,10 @@ val animation2 = AnimationData()
 #### Property Access
 All parameters are public, thus they can be set as properties:
 ```
-val animation3 = AnimationData()
-animation3.animation = Animation.SPARKLE
-animation3.color1 = "0xFFFF"
+val animation3 = AnimationData().apply {
+    animation = Animation.SPARKLE
+    color1 = "0xFFFF"
+}
 animation3.delay = 50
 ```
 **Note: It is recommended to set the animation parameter first, as it is required and used to find default values for delay and spacing when applicable.**
