@@ -18,8 +18,13 @@ The animation that will be run. See the [`Animation`](https://animatedledstrip.g
 #### Color: `MutableList<ColorContainerInterface>`
 A list of the `ColorContainer`s used in the animation.
 
+There are a couple of methods for manipulating the list without directly accessing it:
+- `color()` takes two arguments. The first is a `ColorContainer` (or `PreparedColorContainer`), a `Long` or `Int`, or a hexadecimal `String`. The second is an `Int` representing where in the list it should be added (defaults to 0)
+- `addColor()` takes only the first argument and appends it to the end of the list
+- `color0()`, `color1()`, `color2()`, `color3()` and `color4()` are shortcuts for getting and setting the first 5 colors
+
 #### Continuous: `Boolean`
-Specifies if an animation will run endlessly until stopped (default = `true`)
+Specifies if an animation will run endlessly until stopped (default = `true`).
 
 #### Delay
 The delay to be used in the animation. Usage is animation-dependent but is usually used as the delay between iterations of a loop in the animation.
