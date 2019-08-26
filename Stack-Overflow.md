@@ -5,5 +5,4 @@
 
 |Parameter|Requirement|Default|
 |:-:|:-:|:-:|
-|color1|Required|
-|color2|Required|
+|colors|2|
