@@ -11,4 +11,4 @@ Some animations are tagged with a [`@NonRepetitive`](https://animatedledstrip.gi
 All other animations are 'Repetitive' animations that usually look better when run endlessly.
 
 ## Radial (![Radial](https://img.shields.io/badge/%20-radial-yellow.svg))
-A Radial animation is one which starts at a central point and radiates outward. Radial animations can be non-repetitive or repetitive. Examples include [Ripple](Ripple) and [Splat](Splat).
+A Radial animation [`@Radial`](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.animationutils/-radial/index.html) is one which starts at a central point and radiates outward. Radial animations can be non-repetitive or repetitive. Examples include [Ripple](Ripple) and [Splat](Splat).
