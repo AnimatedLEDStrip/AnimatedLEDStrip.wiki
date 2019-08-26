@@ -1,8 +1,8 @@
 ## [Animation Info](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.animationutils/-animation-info/index.html)
 [![AnimatedLEDStrip Supported](https://img.shields.io/badge/AnimatedLEDStrip-supported-green.svg)](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/wiki#animatedledstrip)
 [![AnimatedLEDStripNonConcurrent Not Supported](https://img.shields.io/badge/AnimatedLEDStripNonConcurrent-not%20supported-red.svg)](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/wiki#animatedledstripnonconcurrent)
-[![Repetitive](https://img.shields.io/badge/%20-repetitive-blue.svg)](Repetitive-vs-NonRepetitive)
-![Radial](https://img.shields.io/badge/%20-radial-yellow.svg)
+[![Repetitive](https://img.shields.io/badge/-repetitive-blue.svg)](Repetitive-vs-NonRepetitive)
+![Radial](https://img.shields.io/badge/-radial-yellow.svg)
 ![Experimental](https://img.shields.io/badge/-experimental-red.svg)
 
 |Parameter|Requirement|Default|
