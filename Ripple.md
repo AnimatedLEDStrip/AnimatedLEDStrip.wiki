@@ -3,6 +3,7 @@
 [![AnimatedLEDStripNonConcurrent Not Supported](https://img.shields.io/badge/AnimatedLEDStripNonConcurrent-not%20supported-red.svg)](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/wiki#animatedledstripnonconcurrent)
 [![Repetitive](https://img.shields.io/badge/%20-repetitive-blue.svg)](Repetitive-vs-NonRepetitive)
 ![Radial](https://img.shields.io/badge/%20-radial-yellow.svg)
+![Radial](https://img.shields.io/badge/%20-experimental-red.svg)
 
 |Parameter|Requirement|Default|
 |:-:|:-:|:-:|
