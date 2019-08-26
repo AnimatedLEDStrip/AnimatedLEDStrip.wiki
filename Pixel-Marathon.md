@@ -5,11 +5,7 @@
 
 |Parameter|Requirement|Default|
 |:-:|:-:|:-:|
-|color1|Required|
-|color2|Required|
-|color3|Required|
-|color4|Required|
-|color5|Required|
+|colors|5|
 |delay|Optional|8|
 
 ## [Animation Signature](Animation-Signatures)
