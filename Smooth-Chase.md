@@ -5,9 +5,11 @@
 
 |Parameter|Requirement|Default|
 |:-:|:-:|:-:|
-|colorList|Required|
+|colors|1*|
 |delay|Optional|50|
 |direction|Required|
+
+*Preferably a ColorContainer with multiple colors
 
 ## Description
 The [`colorsFromPalette`](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.leds/colors-from-palette.html) function is used to create a collection of colors for the strip:
