@@ -5,8 +5,7 @@
 
 |Parameter|Requirement|Default|
 |:-:|:-:|:-:|
-|color1|Required|
-|color2|Optional|[CCBlack](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.colors.ccpresets/-c-c-black.html)|
+|colors|1|
 |delay|Optional|100|
 |direction|Required|
 |spacing|Optional|3|
