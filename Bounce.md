@@ -5,12 +5,11 @@
 
 |Parameter|Requirement|Default|
 |:-:|:-:|:-:|
-|color1|Required|
-|color2|Optional|[CCBlack](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.colors.ccpresets/-c-c-black.html)|
+|colors|1|
 |delay|Optional|10|
 
 ## Description
-Similar to [Bounce to Color](Bounce-to-Color) but the ends fade to `color2` after being set to `color1`.
+Similar to [Bounce to Color](Bounce-to-Color) but the ends fade back after being set to `colors[0]`.
 
 ## [Animation Signature](Animation-Signatures)
 ![Bounce Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/bounce.png)
