@@ -5,9 +5,11 @@
 
 |Parameter|Requirement|Default|
 |:-:|:-:|:-:|
-|colorList|Required|
+|colors|1*|
 |delay|Optional|50|
 |direction|Required|
+
+*Preferably a ColorContainer with multiple colors
 
 ## Description
 Like a [Smooth Chase](Smooth-Chase) animation, but the whole strip is the same color while fading through the palette.
