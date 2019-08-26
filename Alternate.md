@@ -9,7 +9,7 @@
 |delay|Optional|1000|
 
 ## Description
-Strip alternates between `color1` and `color2` at the specified rate (`delay` milliseconds between changes).
+Strip alternates between `colors[0]` and `colors[1]` at the specified rate (`delay` milliseconds between changes).
 
 ## [Animation Signature](Animation-Signatures)
 ![Alternate Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/alternate.png)
