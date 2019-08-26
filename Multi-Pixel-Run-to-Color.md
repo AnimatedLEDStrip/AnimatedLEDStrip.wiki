@@ -5,7 +5,7 @@
 
 |Parameter|Requirement|Default|
 |:-:|:-:|:-:|
-|color1|Required|
+|colors|1|
 |delay|Optional|150|
 |direction|Required|
 |spacing|Optional|3|
