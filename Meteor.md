@@ -11,8 +11,8 @@
 |direction|Required|
 
 ## Description
-Like a [Pixel Run](Pixel-Run) animation, but the 'running' pixel has a trail behind it where the pixels fade from 
-`color1` to `color2` over ~20 iterations.
+Like a [Pixel Run](Pixel-Run) animation, but the 'running' pixel has a trail behind it where the pixels fade back from 
+`color1` over ~20 iterations.
 
 ## [Animation Signature](Animation-Signatures)
-![Pixel Run with Trail Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/pixel_run_with_trail.png)
+![Meteor Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/meteor.png)
