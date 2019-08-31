@@ -13,6 +13,4 @@
 |distance|Optional|Until Ends of Strip|
 
 ## [Animation Signature](Animation-Signatures)
-Shown is a non-continuous Ripple animation, followed by a continuous Ripple animation.
-
 ![Ripple Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/ripple.png)
