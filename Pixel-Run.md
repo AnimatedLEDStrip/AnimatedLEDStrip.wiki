@@ -1,6 +1,4 @@
 ## [Animation Info](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.animationutils/-animation-info/index.html)
-[![AnimatedLEDStrip Supported](https://img.shields.io/badge/AnimatedLEDStrip-supported-green.svg)](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/wiki#animatedledstrip)
-[![AnimatedLEDStripNonConcurrent Supported](https://img.shields.io/badge/AnimatedLEDStripNonConcurrent-supported-green.svg)](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/wiki#animatedledstripnonconcurrent)
 [![Repetitive](https://img.shields.io/badge/-repetitive-blue.svg)](Repetitive-vs-NonRepetitive-vs-Radial)
 
 |Parameter|Requirement|Default|
@@ -10,7 +8,8 @@
 |direction|Required|
 
 ## Description
-The strip is set to `color2`, then a pixel 'runs' along the strip. Similar to [Multi-Pixel Run](Multi-Pixel-Run) but with only one pixel.
+A pixel colored from `pCols[0]` runs along the strip.
+Similar to [Multi-Pixel Run](Multi-Pixel-Run) but with only one pixel.
 
 ## [Animation Signature](Animation-Signatures)
 ![Pixel Run Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/pixel_run.png)
