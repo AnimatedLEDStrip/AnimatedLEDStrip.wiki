@@ -1,4 +1,4 @@
-## [Animation Info](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.animationutils/-animation-info/index.html)
+## Animation Info
 [![Non-Repetitive](https://img.shields.io/badge/-non%20repetitive-lightgrey.svg)](Repetitive-vs-NonRepetitive-vs-Radial)
 
 |Parameter|Requirement|Default|
@@ -9,7 +9,7 @@
 |spacing|Optional|3|
 
 ## Description
-Similar to [Multi-Pixel Run](Multi-Pixel-Run) but LEDs do not revert back to their original color.
+Similar to Multi-Pixel Run but LEDs do not revert back to their prolonged color.
 
 ## [Animation Signature](Animation-Signatures)
 ![Multi-Pixel Run to Color Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/multi_pixel_run_to_color.png)
