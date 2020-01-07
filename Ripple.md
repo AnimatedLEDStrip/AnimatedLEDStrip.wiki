@@ -7,7 +7,7 @@
 |colors|1|
 |center|Optional|`numLEDs` / 2|
 |delay|Optional|30|
-|distance|Optional|Until Ends of Strip|
+|distance|Optional|Until Ends of Strip/Section|
 
 ## Description
 Starts two Meteor animations running in opposite directions from `center`, stopping after traveling `distance` or at the end of the strip/section, whichever comes first.
