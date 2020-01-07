@@ -7,7 +7,7 @@
 |delay|Optional|50|
 |direction|Required|
 
-*Preferably a ColorContainer with multiple colors
+*Preferably a `ColorContainer` with multiple colors
 
 ## Description
 Each pixel is set to its respective color in `pCols[0]`.
