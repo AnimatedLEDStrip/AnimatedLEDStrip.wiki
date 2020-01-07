@@ -5,6 +5,7 @@
   - [Alternate](Alternate)
   - [Bounce](Bounce)
   - [Bounce to Color](Bounce-to-Color)
+  - [Cat Toy](Cat-Toy)
   - [Meteor](Meteor)
   - [Multi-Pixel Run](Multi-Pixel-Run)
   - [Multi-Pixel Run to Color](Multi-Pixel-Run-to-Color)
