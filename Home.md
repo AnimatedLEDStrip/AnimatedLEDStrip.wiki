@@ -23,5 +23,5 @@ Structures how animations are called by defining a way to set parameters such as
 ### [ColorContainer](Using-ColorContainers)
 A structure for holding a set of colors for the whole LED strip.
 
-### [StripInfo](https://github.com/AnimatedLEDStrip/AnimatedLEDStripServer/wiki/Device-Libraries)
+### [StripInfo](https://github.com/AnimatedLEDStrip/AnimatedLEDStripServer/wiki/Device-Libraries#stripinfo)
 A structure for setting properties for creating the LED strip such as number of LEDs, pin, among others.
