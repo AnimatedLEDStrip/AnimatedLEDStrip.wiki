@@ -1,8 +1,13 @@
-## [Animation Info](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.animationutils/-animation-info/index.html)
-[![AnimatedLEDStrip Supported](https://img.shields.io/badge/AnimatedLEDStrip-supported-green.svg)](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/wiki#animatedledstrip)
-[![AnimatedLEDStripNonConcurrent Not Supported](https://img.shields.io/badge/AnimatedLEDStripNonConcurrent-not%20supported-red.svg)](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/wiki#animatedledstripnonconcurrent)
+## Animation Info
 [![Repetitive](https://img.shields.io/badge/-repetitive-blue.svg)](Repetitive-vs-NonRepetitive-vs-Radial)
 
 |Parameter|Requirement|Default|
 |:-:|:-:|:-:|
 |colors|2|
+|delay|Optional|2|
+
+## Description
+Two Stack animations are started from opposite ends of the strip/section.
+The stacks meet in the middle and 'overflow' their half.
+And yes, the pun was very much intended.
+Note that this animation has a quadratic time complexity, meaning it gets very long very quickly.
