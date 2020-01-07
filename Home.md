@@ -1,13 +1,27 @@
 # AnimatedLEDStrip
 
 ## History
-The AnimatedLEDStrip project started as a project for the Software Design class at St. Olaf College in spring 2018. Originally, it was a [C++ library for Arduinos](https://github.com/AnimatedLEDStrip/AnimatedLEDStripCppArduino) that expanded on the well-known [FastLED](https://github.com/FastLED/FastLED) library. That fall, for the Parallel and Distributed Computing class, the project was ported to Kotlin and Raspberry Pis and incorporated multithreading. It was later expanded to support multiple platforms.
+The AnimatedLEDStrip project started as a project for the Software Design class at St. Olaf College in spring 2018.
+Originally, it was a [C++ library for Arduinos](https://github.com/AnimatedLEDStrip/AnimatedLEDStripCppArduino) that expanded on the well-known [FastLED](https://github.com/FastLED/FastLED) library.
+That fall, for the Parallel and Distributed Computing class, the project was ported to Kotlin and Raspberry Pis and incorporated multithreading.
+It was later expanded to support multiple platforms.
 
 ## Overview
-There are two important classes in the library: `AnimatedLEDStrip` and `AnimatedLEDStripNonConcurrent`.
 
 ### [AnimatedLEDStrip](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.leds/-animated-l-e-d-strip/index.html)
-This is similar to `AnimatedLEDStripNonConcurrent`, but with concurrency added. This is the main focus of development in the library at this time. Most new animations are added here. Concurrency adds many more possibilities for animations and allows multiple animations to be run in parallel on the same strip. The Pixel Marathon and Stack Overflow animations would not be possible without concurrency.
+Handles running animations.
+Allowing concurrency adds many more possibilities for animations and allows multiple animations to be run in parallel on the same strip.
+Animations such as Pixel Marathon, Stack Overflow, Ripple, etc. would not be possible without concurrency.
 
-### [AnimatedLEDStripNonConcurrent](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.leds/-animated-l-e-d-strip-non-concurrent/index.html)
-The `AnimatedLEDStripNonConcurrent` class is essentially a port of the original C++ AnimatedLEDStrip class. Not all animations are supported by the `AnimatedLEDStripNonConcurrent` class, supported animations are marked with ![AnimatedLEDStripNonConcurrent Supported](https://img.shields.io/badge/AnimatedLEDStripNonConcurrent-supported-green.svg).
+### [LEDStrip](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.leds/-l-e-d-strip/index.html)
+Handles sending data to the LEDs.
+Uses mutexes to prevent pixels from being changed by multiple animations simultaneously.
+
+### [AnimationData](Running-an-Animation)
+Structures how animations are called by defining a way to set parameters such as animation, colors, delay, etc.
+
+### [ColorContainer](Using-ColorContainers)
+A structure for holding a set of colors for the whole LED strip.
+
+### [StripInfo](https://github.com/AnimatedLEDStrip/AnimatedLEDStripServer/wiki/Device-Libraries)
+A structure for setting properties for creating the LED strip such as number of LEDs, pin, among others.
