@@ -1,7 +1,8 @@
-The AnimatedLEDStrip library includes the [`ColorContainer`](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.colors/-color-container/index.html) class, which is used to send colors to an animation. A ColorContainer can hold a variable number of colors and will prepare a 'palette' when it is sent to the animation so the colors fade from one to the next along the whole strip.
+The AnimatedLEDStrip library includes the [`ColorContainer`](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.colors/-color-container/index.html) class, which is used to send colors to an animation.
+A `ColorContainer` can hold a variable number of colors and will prepare the colors when it is sent to the animation so the colors fade from one to the next along the whole strip.
 
 Colors can be set and retrieved using a variety of methods. Examples include:
-```
+```kt
 val a = ColorContainer(0xFF, 0xFF00FF)        // Construction with a variable number of arguments
 val b = ColorContainer(0xFFFF)
 
@@ -19,11 +20,11 @@ a[2..4] = 0xFFFF00                            // a.colors = [0xFF, 0xFF00, 0xFFF
 a[0, 3] = 0x0                                 // a.colors = [0x0,  0xFF00, 0xFFFF00, 0x0,      0xFFFF00]
 ```
 
-See the [ColorContainer](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.colors/-color-container/index.html) documentation for more details.
-
 ## `grayscale()` vs `grayscaled()` and `invert()` vs `inverse()`
-The ColorContainer class contains methods for grayscaling and inverting the colors inside it. There are slight differences between `grayscale()` and `grayscaled()`, and between `invert()` and `inverse()`. For example:
-```
+The `ColorContainer` class contains methods for grayscaling and inverting the colors inside it.
+There are slight differences between `grayscale()` and `grayscaled()`, and between `invert()` and `inverse()`.
+For example:
+```kt
 val c = ColorContainer(0xFF00FF, 0xFFFF00)
 c.invert()                                            // c.colors = [0x00FF00, 0x0000FF]
 val d = c.inverse()                                   // c.colors = [0x00FF00, 0x0000FF]
@@ -31,6 +32,6 @@ val d = c.inverse()                                   // c.colors = [0x00FF00, 0
 ```
 Notice how `invert()` changed the colors in `c` while `inverse()` did not.
 
-`grayscale()` and `invert()` change the ColorContainer they are invoked upon and return a reference to that ColorContainer.
+`grayscale()` and `invert()` change the `ColorContainer` they are invoked upon and return a reference to that `ColorContainer`.
 
-`grayscaled()` and `inverse()` create a new ColorContainer with the grayscale/inverse and return the new ColorContainer while leaving the original alone.
+`grayscaled()` and `inverse()` create a new `ColorContainer` with the grayscale/inverse and return the new `ColorContainer` while leaving the original alone.
