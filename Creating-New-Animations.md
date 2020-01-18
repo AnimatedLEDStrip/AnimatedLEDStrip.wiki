@@ -14,5 +14,5 @@ There are multiple steps to creating a new animation:
 - Add a wiki page for the animation. See other animations for a template, but it should include:
   - Info about the animation, taken from the `AnimationInfo` instance
   - A description of the animation, likely the same as the documentation comment for the animation
-  - A png image created by the image debugging feature of the library
+  - An [animation signature](Animation-Signatures) created by the image debugging feature of the library
 - Add the name of the animation to the Android app's animation list in [`strings.xml`](https://github.com/AnimatedLEDStrip/AnimatedLEDStripAndroidControl/blob/master/app/src/main/res/values/strings.xml)
