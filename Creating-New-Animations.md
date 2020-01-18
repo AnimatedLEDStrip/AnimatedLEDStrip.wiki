@@ -11,6 +11,7 @@ There are multiple steps to creating a new animation:
 - Add the animation to the when statement in the run function in [`AnimatedLEDStrip.kt`](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/src/main/java/animatedledstrip/leds/AnimatedLEDStrip.kt)
 
 ### Recommended
+- Add a test for the animation to [`AnimationTests.kt`](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/src/test/java/AnimationTests.kt)
 - Add a wiki page for the animation. See other animations for a template, but it should include:
   - Info about the animation, taken from the `AnimationInfo` instance
   - A description of the animation, likely the same as the documentation comment for the animation
