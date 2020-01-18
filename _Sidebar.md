@@ -21,6 +21,7 @@
   - [Stack](Stack)
   - [Stack Overflow](Stack-Overflow)
   - [Wipe](Wipe)
+- [Creating New Animations](Creating-New-Animations)
 - [Repetitive, Non-Repetitive and Radial Animations](Repetitive-vs-NonRepetitive-vs-Radial)
 - [Prolonged vs Actual Color](Prolonged-Color-vs-Actual-Color)
 - [Animation Signatures](Animation-Signatures)
