@@ -1,13 +1,20 @@
 ## Animation Info
-[![Repetitive](https://img.shields.io/badge/-repetitive-blue.svg)](Repetitive-vs-NonRepetitive-vs-Radial)
+[![Repetitive](https://img.shields.io/badge/-repetitive-blue.svg)](Repetitive-vs-NonRepetitive)
 
-|Parameter|Requirement|Default|
+|Quality|Usage|Default|
 |:-:|:-:|:-:|
-|colors|5|
-|delay|Optional|8|
+|name|Pixel Marathon||
+|abbr|PXM||
+|repetitive|true||
+|minimum colors|1||
+|unlimited colors|true||
+|center|NOTUSED||
+|delay|USED|8|
+|direction|USED||
+|distance|NOTUSED||
+|spacing|NOTUSED||
 
 ## Description
-Watch 10 pixels (2 of each color per iteration) race each other along the strip (or strip section).
-
+Watch pixels race each other along the strip.
 ## [Animation Signature](Animation-Signatures)
 ![Pixel Marathon Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/pixel_marathon.png)

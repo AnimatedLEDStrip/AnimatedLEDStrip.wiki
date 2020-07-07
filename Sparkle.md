@@ -1,15 +1,22 @@
 ## Animation Info
-[![Repetitive](https://img.shields.io/badge/-repetitive-blue.svg)](Repetitive-vs-NonRepetitive-vs-Radial)
+[![Repetitive](https://img.shields.io/badge/-repetitive-blue.svg)](Repetitive-vs-NonRepetitive)
 
-|Parameter|Requirement|Default|
+|Quality|Usage|Default|
 |:-:|:-:|:-:|
-|colors|1|
-|delay|Optional|50|
+|name|Sparkle||
+|abbr|SPK||
+|repetitive|true||
+|minimum colors|1||
+|unlimited colors|false||
+|center|NOTUSED||
+|delay|USED|50|
+|direction|NOTUSED||
+|distance|NOTUSED||
+|spacing|NOTUSED||
 
 ## Description
-Each LED is changed to `pCols[0]` for delay milliseconds before reverting to its prolonged color.
+Each LED is changed to `pCols[0]` for delay millisecondsbefore reverting to its prolonged color.
 A separate thread is created for each pixel.
-Each thread waits up to 5 seconds before sparkling its pixel.
-
+Each thread waits up to `delay * 100` milliseconds beforesparkling its pixel.
 ## [Animation Signature](Animation-Signatures)
-![Sparkle Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/sparkle.png)
+![Sparkle Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/merge_sort_sequential.png)

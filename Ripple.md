@@ -1,17 +1,21 @@
 ## Animation Info
-[![Repetitive](https://img.shields.io/badge/-repetitive-blue.svg)](Repetitive-vs-NonRepetitive-vs-Radial)
-[![Radial](https://img.shields.io/badge/-radial-yellow.svg)](Repetitive-vs-NonRepetitive-vs-Radial)
+[![Repetitive](https://img.shields.io/badge/-repetitive-blue.svg)](Repetitive-vs-NonRepetitive)
 
-|Parameter|Requirement|Default|
+|Quality|Usage|Default|
 |:-:|:-:|:-:|
-|colors|1|
-|center|Optional|`numLEDs` / 2|
-|delay|Optional|30|
-|distance|Optional|Until Ends of Strip/Section|
+|name|Ripple||
+|abbr|RPL||
+|repetitive|true||
+|minimum colors|1||
+|unlimited colors|false||
+|center|USED||
+|delay|USED|30|
+|direction|NOTUSED||
+|distance|USED|whole strip|
+|spacing|NOTUSED||
 
 ## Description
-Starts two Meteor animations running in opposite directions from `center`, stopping after traveling `distance` or at the end of the strip/section, whichever comes first.
-Does not wait for the Meteor animations to be complete before returning, giving a ripple-like appearance when run continuously.
-
+Starts two [Meteor](Meteor) animations running in oppositedirections from `center`, stopping after traveling `distance`or at the end of the strip/section, whichever comes first.
+Does not wait for the Meteor animations to be complete beforereturning, giving a ripple-like appearance when run continuously.
 ## [Animation Signature](Animation-Signatures)
 ![Ripple Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/ripple.png)
