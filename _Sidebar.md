@@ -31,7 +31,7 @@
   - [Wipe](Wipe)
 <!-- END ANIM LIST -->
 - [Creating New Animations](Creating-New-Animations)
-- [Repetitive, Non-Repetitive and Radial Animations](Repetitive-vs-NonRepetitive-vs-Radial)
+- [Repetitive and Non-Repetitive Animations](Repetitive-vs-NonRepetitive)
 - [Prolonged vs Actual Color](Prolonged-Color-vs-Actual-Color)
 - [Animation Signatures](Animation-Signatures)
 - [Emulation](Emulation)
