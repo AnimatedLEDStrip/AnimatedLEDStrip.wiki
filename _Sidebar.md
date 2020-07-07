@@ -1,6 +1,12 @@
 - [Home](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/wiki)
 - [Running an Animation](Running-an-Animation)
 - [ColorContainers](Using-ColorContainers)
+- [Creating New Animations](Creating-New-Animations)
+- [Repetitive and Non-Repetitive Animations](Repetitive-vs-NonRepetitive)
+- [Prolonged vs Temporary Color](Prolonged-Color-vs-Temporary-Color)
+- [Animation Signatures](Animation-Signatures)
+- [Emulation](Emulation)
+
 <!-- START ANIM LIST -->
 - **Animations**
   - [Alternate](Alternate)
@@ -30,8 +36,3 @@
   - [Stack Overflow](Stack-Overflow)
   - [Wipe](Wipe)
 <!-- END ANIM LIST -->
-- [Creating New Animations](Creating-New-Animations)
-- [Repetitive and Non-Repetitive Animations](Repetitive-vs-NonRepetitive)
-- [Prolonged vs Actual Color](Prolonged-Color-vs-Actual-Color)
-- [Animation Signatures](Animation-Signatures)
-- [Emulation](Emulation)
