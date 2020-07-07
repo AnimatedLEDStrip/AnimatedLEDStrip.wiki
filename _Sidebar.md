@@ -1,6 +1,7 @@
 - [Home](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/wiki)
 - [Running an Animation](Running-an-Animation)
 - [ColorContainers](Using-ColorContainers)
+<!-- START ANIM LIST -->
 - **Animations**
   - [Alternate](Alternate)
   - [Bounce](Bounce)
@@ -21,6 +22,7 @@
   - [Stack](Stack)
   - [Stack Overflow](Stack-Overflow)
   - [Wipe](Wipe)
+<!-- END ANIM LIST -->
 - [Creating New Animations](Creating-New-Animations)
 - [Repetitive, Non-Repetitive and Radial Animations](Repetitive-vs-NonRepetitive-vs-Radial)
 - [Prolonged vs Actual Color](Prolonged-Color-vs-Actual-Color)
