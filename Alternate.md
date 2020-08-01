@@ -10,7 +10,7 @@
 |abbr|`ALT`||
 |repetitive|`true`||
 |minimum colors|`2`||
-|unlimited colors|`false`||
+|unlimited colors|`true`||
 |center|`NOTUSED`||
 |delay|`USED`|`1000`|
 |direction|`NOTUSED`||
@@ -18,7 +18,9 @@
 |spacing|`NOTUSED`||
 
 ## Description
-Strip alternates between `pCols[0]` and `pCols[1]`, delaying delay milliseconds between changes.
+Strip alternates* between each color in pCols, delaying delay milliseconds between changes.
+
+* alternate may not be the best word because this animation supports more than two colors
 
 ## [Animation Signature](Animation-Signatures)
 ![Alternate Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/alternate.png)
