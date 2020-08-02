@@ -20,7 +20,7 @@
 ## Description
 Strip alternates* between each color in pCols, delaying delay milliseconds between changes.
 
-* alternate may not be the best word because this animation supports more than two colors
+\* alternate may not be the best word because this animation supports more than two colors
 
 ## [Animation Signature](Animation-Signatures)
 ![Alternate Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/alternate.png)
