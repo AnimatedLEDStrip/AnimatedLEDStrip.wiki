@@ -2,23 +2,22 @@
 <!-- MAKE CHANGES TO THE AnimationInfo INSTANCE ASSOCIATED WITH THIS ANIMATION -->
 
 ## Animation Info
-[![Non-Repetitive](https://img.shields.io/badge/-non%20repetitive-lightgrey.svg)](Repetitive-vs-NonRepetitive)
 
-|Quality|Usage|Default|
-|:-:|:-:|:-:|
-|name|`Color`||
-|abbr|`COL`||
-|repetitive|`false`||
-|minimum colors|`1`||
-|unlimited colors|`false`||
-|center|`NOTUSED`||
-|delay|`NOTUSED`||
-|direction|`NOTUSED`||
-|distance|`NOTUSED`||
-|spacing|`NOTUSED`||
+|Quality|Value|
+|:-:|:-:|
+|name|`Color`|
+|abbr|`COL`|
+|runCountDefault|`1`|
+|minimum colors|`1`|
+|unlimited colors|`false`|
+|dimensionality|`[ONE_DIMENSIONAL, TWO_DIMENSIONAL, THREE_DIMENSIONAL]`|
+|directional|`false`|
+
+|Parameter|Type|Default Value|Description|
+|:-:|:-:|:-:|:-:|
 
 ## Description
-Sets the strip to a color.
+Set the strip to a color.
 
 ## [Animation Signature](Animation-Signatures)
 ![Color Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/color.png)

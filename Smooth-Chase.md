@@ -2,24 +2,24 @@
 <!-- MAKE CHANGES TO THE AnimationInfo INSTANCE ASSOCIATED WITH THIS ANIMATION -->
 
 ## Animation Info
-[![Repetitive](https://img.shields.io/badge/-repetitive-blue.svg)](Repetitive-vs-NonRepetitive)
 
-|Quality|Usage|Default|
-|:-:|:-:|:-:|
-|name|`Smooth Chase`||
-|abbr|`SCH`||
-|repetitive|`true`||
-|minimum colors|`1`||
-|unlimited colors|`false`||
-|center|`NOTUSED`||
-|delay|`USED`|`50`|
-|direction|`USED`||
-|distance|`NOTUSED`||
-|spacing|`NOTUSED`||
+|Quality|Value|
+|:-:|:-:|
+|name|`Smooth Chase`|
+|abbr|`SCH`|
+|runCountDefault|Endless|
+|minimum colors|`1`|
+|unlimited colors|`false`|
+|dimensionality|`[ONE_DIMENSIONAL]`|
+|directional|`true`|
+
+|Parameter|Type|Default Value|Description|
+|:-:|:-:|:-:|:-:|
+|interMovementDelay|`Int`|`50`|Delay between movements in the animation|
 
 ## Description
-Each pixel is set to its respective color in `pCols[0]`.
-Then, if the direction is `Direction.FORWARD`, each pixel is set to `pCols[0][i + 1]`, then `pCols[0][i + 2]`, etc. to create the illusion that the animation is 'moving'.
+Each pixel is set to its respective color in `colors[0]`.
+Then, if the direction is `Direction.FORWARD`, each pixel is set to `colors[0][i + 1]`, then `colors[0][i + 2]`, etc. to create the illusion that the animation is 'moving'.
 If the direction is `Direction.BACKWARD`, the same happens but with indices `i`, `i-1`, `i-2`, etc.
 Works best with a ColorContainer with multiple colors.
 

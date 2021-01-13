@@ -2,20 +2,19 @@
 <!-- MAKE CHANGES TO THE AnimationInfo INSTANCE ASSOCIATED WITH THIS ANIMATION -->
 
 ## Animation Info
-[![Non-Repetitive](https://img.shields.io/badge/-non%20repetitive-lightgrey.svg)](Repetitive-vs-NonRepetitive)
 
-|Quality|Usage|Default|
-|:-:|:-:|:-:|
-|name|`Fade to Color`||
-|abbr|`FTC`||
-|repetitive|`false`||
-|minimum colors|`1`||
-|unlimited colors|`false`||
-|center|`NOTUSED`||
-|delay|`USED`|`30`|
-|direction|`NOTUSED`||
-|distance|`NOTUSED`||
-|spacing|`NOTUSED`||
+|Quality|Value|
+|:-:|:-:|
+|name|`Fade to Color`|
+|abbr|`FTC`|
+|runCountDefault|`1`|
+|minimum colors|`1`|
+|unlimited colors|`false`|
+|dimensionality|`[ONE_DIMENSIONAL, TWO_DIMENSIONAL, THREE_DIMENSIONAL]`|
+|directional|`false`|
+
+|Parameter|Type|Default Value|Description|
+|:-:|:-:|:-:|:-:|
 
 ## Description
 Fade the strip to a color.

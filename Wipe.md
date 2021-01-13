@@ -2,23 +2,26 @@
 <!-- MAKE CHANGES TO THE AnimationInfo INSTANCE ASSOCIATED WITH THIS ANIMATION -->
 
 ## Animation Info
-[![Non-Repetitive](https://img.shields.io/badge/-non%20repetitive-lightgrey.svg)](Repetitive-vs-NonRepetitive)
 
-|Quality|Usage|Default|
-|:-:|:-:|:-:|
-|name|`Wipe`||
-|abbr|`WIP`||
-|repetitive|`false`||
-|minimum colors|`1`||
-|unlimited colors|`false`||
-|center|`NOTUSED`||
-|delay|`USED`|`10`|
-|direction|`USED`||
-|distance|`NOTUSED`||
-|spacing|`NOTUSED`||
+|Quality|Value|
+|:-:|:-:|
+|name|`Wipe`|
+|abbr|`WIP`|
+|runCountDefault|`1`|
+|minimum colors|`1`|
+|unlimited colors|`false`|
+|dimensionality|`[ONE_DIMENSIONAL, TWO_DIMENSIONAL, THREE_DIMENSIONAL]`|
+|directional|`false`|
+
+|Parameter|Type|Default Value|Description|
+|:-:|:-:|:-:|:-:|
+|interMovementDelay|`Int`|`30`|Delay between movements in the animation|
+|movementPerIteration|`Double`|`1.0`|How far to move during each iteration of the animation|
 
 ## Description
-Similar to a [Pixel Run](Pixel-Run) animation, but the pixels do not revert to their prolonged color.
+Wipes a plane through all pixels, leaving behind colors[0].
+
+Note: Two-dimensional operation requires plane to be rotated around the X axis (probably by Pi/2 radians in most use cases)
 
 ## [Animation Signature](Animation-Signatures)
 ![Wipe Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/wipe.png)

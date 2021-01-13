@@ -2,24 +2,27 @@
 <!-- MAKE CHANGES TO THE AnimationInfo INSTANCE ASSOCIATED WITH THIS ANIMATION -->
 
 ## Animation Info
-[![Repetitive](https://img.shields.io/badge/-repetitive-blue.svg)](Repetitive-vs-NonRepetitive)
 
-|Quality|Usage|Default|
-|:-:|:-:|:-:|
-|name|`Fireworks`||
-|abbr|`FWK`||
-|repetitive|`true`||
-|minimum colors|`1`||
-|unlimited colors|`true`||
-|center|`NOTUSED`||
-|delay|`USED`|`30`|
-|direction|`NOTUSED`||
-|distance|`USED`|`20`|
-|spacing|`NOTUSED`||
+|Quality|Value|
+|:-:|:-:|
+|name|`Fireworks`|
+|abbr|`FWK`|
+|runCountDefault|Endless|
+|minimum colors|`1`|
+|unlimited colors|`true`|
+|dimensionality|`[ONE_DIMENSIONAL]`|
+|directional|`false`|
+
+|Parameter|Type|Default Value|Description|
+|:-:|:-:|:-:|:-:|
+|interMovementDelay|`Int`|`30`|Delay between movements in the ripple animation|
+|interAnimationDelay|`Int`|`500`|Time between start of one animation and start of the next|
+|movementPerIteration|`Double`|`1.0`|How far to move during each iteration of the animation|
+|distance|`Distance`|`PercentDistance(x=0.1, y=0.1, z=0.1)`|Distance each firework should travel|
 
 ## Description
-Runs [Ripple](Ripple) animations from random centers in the section, with a predefined distance.
-Color is chosen randomly from `pCols`.
+Runs [Ripple](Ripple) animations from random center points within the defined locations of all pixels, travelling a predefined distance.
+Color is chosen randomly from `colors`.
 
 ## [Animation Signature](Animation-Signatures)
 ![Fireworks Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/fireworks.png)

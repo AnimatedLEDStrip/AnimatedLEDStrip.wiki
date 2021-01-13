@@ -2,26 +2,26 @@
 <!-- MAKE CHANGES TO THE AnimationInfo INSTANCE ASSOCIATED WITH THIS ANIMATION -->
 
 ## Animation Info
-[![Non-Repetitive](https://img.shields.io/badge/-non%20repetitive-lightgrey.svg)](Repetitive-vs-NonRepetitive)
 
-|Quality|Usage|Default|
-|:-:|:-:|:-:|
-|name|`Stack`||
-|abbr|`STK`||
-|repetitive|`false`||
-|minimum colors|`1`||
-|unlimited colors|`false`||
-|center|`NOTUSED`||
-|delay|`USED`|`10`|
-|direction|`USED`||
-|distance|`NOTUSED`||
-|spacing|`NOTUSED`||
+|Quality|Value|
+|:-:|:-:|
+|name|`Stack`|
+|abbr|`STK`|
+|runCountDefault|`1`|
+|minimum colors|`1`|
+|unlimited colors|`false`|
+|dimensionality|`[ONE_DIMENSIONAL]`|
+|directional|`true`|
+
+|Parameter|Type|Default Value|Description|
+|:-:|:-:|:-:|:-:|
+|interMovementDelay|`Int`|`10`|Delay between movements in the animation|
 
 ## Description
-Pixels are run from one end of the strip/section to the other, 'stacking' up.
+Pixels are run from one end of the strip to the other, 'stacking' up.
 Each pixel has to travel a shorter distance than the last.
 
-Note that this animation has a quadratic time complexity, meaning it gets very long very quickly.
+Note that this animation has a quadratic time complexity.
 
 ## [Animation Signature](Animation-Signatures)
 ![Stack Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/stack.png)

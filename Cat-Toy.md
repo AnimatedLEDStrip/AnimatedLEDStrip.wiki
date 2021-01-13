@@ -2,20 +2,21 @@
 <!-- MAKE CHANGES TO THE AnimationInfo INSTANCE ASSOCIATED WITH THIS ANIMATION -->
 
 ## Animation Info
-[![Repetitive](https://img.shields.io/badge/-repetitive-blue.svg)](Repetitive-vs-NonRepetitive)
 
-|Quality|Usage|Default|
-|:-:|:-:|:-:|
-|name|`Cat Toy`||
-|abbr|`CAT`||
-|repetitive|`true`||
-|minimum colors|`1`||
-|unlimited colors|`false`||
-|center|`NOTUSED`||
-|delay|`USED`|`5`|
-|direction|`NOTUSED`||
-|distance|`NOTUSED`||
-|spacing|`NOTUSED`||
+|Quality|Value|
+|:-:|:-:|
+|name|`Cat Toy`|
+|abbr|`CAT`|
+|runCountDefault|Endless|
+|minimum colors|`1`|
+|unlimited colors|`false`|
+|dimensionality|`[ONE_DIMENSIONAL]`|
+|directional|`false`|
+
+|Parameter|Type|Default Value|Description|
+|:-:|:-:|:-:|:-:|
+|interMovementDelay|`Int`|`5`|Delay between movements in the pixel run animation|
+|maximumWait|`Int`|`1000`|Maximum time spent waiting at a pixel before moving to the next|
 
 ## Description
 Entertain your cat with a pixel running back and forth to random locations, waiting for up to `delay * 500` milliseconds between movements.

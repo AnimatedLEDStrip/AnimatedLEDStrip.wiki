@@ -2,23 +2,26 @@
 <!-- MAKE CHANGES TO THE AnimationInfo INSTANCE ASSOCIATED WITH THIS ANIMATION -->
 
 ## Animation Info
-[![Repetitive](https://img.shields.io/badge/-repetitive-blue.svg)](Repetitive-vs-NonRepetitive)
 
-|Quality|Usage|Default|
-|:-:|:-:|:-:|
-|name|`Pixel Marathon`||
-|abbr|`PXM`||
-|repetitive|`true`||
-|minimum colors|`1`||
-|unlimited colors|`true`||
-|center|`NOTUSED`||
-|delay|`USED`|`8`|
-|direction|`USED`||
-|distance|`NOTUSED`||
-|spacing|`NOTUSED`||
+|Quality|Value|
+|:-:|:-:|
+|name|`Pixel Marathon`|
+|abbr|`PXM`|
+|runCountDefault|Endless|
+|minimum colors|`1`|
+|unlimited colors|`true`|
+|dimensionality|`[ONE_DIMENSIONAL]`|
+|directional|`true`|
+
+|Parameter|Type|Default Value|Description|
+|:-:|:-:|:-:|:-:|
+|interMovementDelay|`Int`|`8`|Delay used during animation|
+|maxInterAnimationDelay|`Int`|`1000`|Maximum time between start of one pixel run and start of the next|
 
 ## Description
 Watch pixels race each other along the strip.
+A color is chosen randomly, then a pixel is sent down the strip.
+After waiting for up to `maxInterAnimationDelay` milliseconds, another pixel is sent.
 
 Note that in the animation signature that there are a couple points where the slope of the line gets shallower (meaning the pixel is 'moving' faster).
 If you look closely, you'll see that there are actually two [Pixel Run](Pixel-Run) subanimations at the same spot engaged in a race condition - quite fitting for this animation.

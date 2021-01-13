@@ -2,24 +2,24 @@
 <!-- MAKE CHANGES TO THE AnimationInfo INSTANCE ASSOCIATED WITH THIS ANIMATION -->
 
 ## Animation Info
-[![Non-Repetitive](https://img.shields.io/badge/-non%20repetitive-lightgrey.svg)](Repetitive-vs-NonRepetitive)
 
-|Quality|Usage|Default|
-|:-:|:-:|:-:|
-|name|`Merge Sort (Parallel)`||
-|abbr|`MSP`||
-|repetitive|`false`||
-|minimum colors|`1`||
-|unlimited colors|`false`||
-|center|`NOTUSED`||
-|delay|`USED`|`50`|
-|direction|`NOTUSED`||
-|distance|`NOTUSED`||
-|spacing|`NOTUSED`||
+|Quality|Value|
+|:-:|:-:|
+|name|`Merge Sort (Parallel)`|
+|abbr|`MSP`|
+|runCountDefault|`1`|
+|minimum colors|`1`|
+|unlimited colors|`false`|
+|dimensionality|`[ONE_DIMENSIONAL]`|
+|directional|`false`|
+
+|Parameter|Type|Default Value|Description|
+|:-:|:-:|:-:|:-:|
+|interMovementDelay|`Int`|`50`|Delay between sorting movements|
 
 ## Description
 Visualization of merge sort.
-`pCols[0]` is randomized, then a parallelized merge sort is used to re-sort it.
+`colors[0]` is randomized, then a parallelized merge sort is used to re-sort it.
 
 ## [Animation Signature](Animation-Signatures)
 ![Merge Sort (Parallel) Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/merge_sort_parallel.png)

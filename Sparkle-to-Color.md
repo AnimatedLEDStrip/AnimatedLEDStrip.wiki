@@ -2,26 +2,26 @@
 <!-- MAKE CHANGES TO THE AnimationInfo INSTANCE ASSOCIATED WITH THIS ANIMATION -->
 
 ## Animation Info
-[![Non-Repetitive](https://img.shields.io/badge/-non%20repetitive-lightgrey.svg)](Repetitive-vs-NonRepetitive)
 
-|Quality|Usage|Default|
-|:-:|:-:|:-:|
-|name|`Sparkle to Color`||
-|abbr|`STC`||
-|repetitive|`false`||
-|minimum colors|`1`||
-|unlimited colors|`false`||
-|center|`NOTUSED`||
-|delay|`USED`|`50`|
-|direction|`NOTUSED`||
-|distance|`NOTUSED`||
-|spacing|`NOTUSED`||
+|Quality|Value|
+|:-:|:-:|
+|name|`Sparkle to Color`|
+|abbr|`STC`|
+|runCountDefault|`1`|
+|minimum colors|`1`|
+|unlimited colors|`false`|
+|dimensionality|`[ONE_DIMENSIONAL, TWO_DIMENSIONAL, THREE_DIMENSIONAL]`|
+|directional|`false`|
+
+|Parameter|Type|Default Value|Description|
+|:-:|:-:|:-:|:-:|
+|maxDelayBeforeSparkle|`Int`|`5000`|Maximum amount of time before a pixel will sparkle|
 
 ## Description
-Similar to the [Sparkle](Sparkle) animation, but the LEDs are not reverted to their prolonged color after the sparkle.
+Similar to the [Sparkle](Sparkle) animation, but the LEDs are not reverted after the sparkle.
 (Their prolonged color is changed as well.)
-A separate thread is created for each pixel.
-Each thread waits up to `delay * 100` seconds before sparkling its pixel.
+A separate coroutine is created for each pixel.
+Each coroutine waits up to `maxDelayBeforeSparkle` seconds before sparkling its pixel.
 
 ## [Animation Signature](Animation-Signatures)
 ![Sparkle to Color Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/sparkle_to_color.png)

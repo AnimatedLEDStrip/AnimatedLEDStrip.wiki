@@ -2,20 +2,24 @@
 <!-- MAKE CHANGES TO THE AnimationInfo INSTANCE ASSOCIATED WITH THIS ANIMATION -->
 
 ## Animation Info
-[![Repetitive](https://img.shields.io/badge/-repetitive-blue.svg)](Repetitive-vs-NonRepetitive)
 
-|Quality|Usage|Default|
-|:-:|:-:|:-:|
-|name|`Ripple`||
-|abbr|`RPL`||
-|repetitive|`true`||
-|minimum colors|`1`||
-|unlimited colors|`false`||
-|center|`USED`||
-|delay|`USED`|`30`|
-|direction|`NOTUSED`||
-|distance|`USED`|`whole strip`|
-|spacing|`NOTUSED`||
+|Quality|Value|
+|:-:|:-:|
+|name|`Ripple`|
+|abbr|`RPL`|
+|runCountDefault|Endless|
+|minimum colors|`1`|
+|unlimited colors|`false`|
+|dimensionality|`[ONE_DIMENSIONAL, TWO_DIMENSIONAL, THREE_DIMENSIONAL]`|
+|directional|`false`|
+
+|Parameter|Type|Default Value|Description|
+|:-:|:-:|:-:|:-:|
+|interMovementDelay|`Int`|`30`|Delay between movements in the animation|
+|interAnimationDelay|`Int`|`500`|Time between start of one animation and start of the next|
+|movementPerIteration|`Double`|`1.0`|How far to move during each iteration of the animation|
+|center|`Location`|`Center of all pixels`|The center of the ripple|
+|distance|`Distance`|`Enough to encompass all pixels`|How far the ripple should travel|
 
 ## Description
 Starts two [Meteor](Meteor) animations running in opposite directions from `center`, stopping after traveling `distance` or at the end of the strip/section, whichever comes first.

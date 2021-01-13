@@ -2,23 +2,24 @@
 <!-- MAKE CHANGES TO THE AnimationInfo INSTANCE ASSOCIATED WITH THIS ANIMATION -->
 
 ## Animation Info
-[![Repetitive](https://img.shields.io/badge/-repetitive-blue.svg)](Repetitive-vs-NonRepetitive)
 
-|Quality|Usage|Default|
-|:-:|:-:|:-:|
-|name|`Smooth Fade`||
-|abbr|`SMF`||
-|repetitive|`true`||
-|minimum colors|`1`||
-|unlimited colors|`false`||
-|center|`NOTUSED`||
-|delay|`USED`|`50`|
-|direction|`NOTUSED`||
-|distance|`NOTUSED`||
-|spacing|`NOTUSED`||
+|Quality|Value|
+|:-:|:-:|
+|name|`Smooth Fade`|
+|abbr|`SMF`|
+|runCountDefault|Endless|
+|minimum colors|`1`|
+|unlimited colors|`false`|
+|dimensionality|`[ONE_DIMENSIONAL]`|
+|directional|`false`|
+
+|Parameter|Type|Default Value|Description|
+|:-:|:-:|:-:|:-:|
+|interColorChangeDelay|`Int`|`50`|Delay between color changes|
+|colorsToFadeThrough|`Int`|`100`|Number of colors to fade through (used to prepare the ColorContainer)|
 
 ## Description
-Like a [Smooth Chase](Smooth-Chase) animation, but the whole strip is the same color while fading through `pCols[0]`.
+Like a [Smooth Chase](Smooth-Chase) animation, but the whole strip is the same color while fading through `colors[0]`.
 
 ## [Animation Signature](Animation-Signatures)
 ![Smooth Fade Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/smooth_fade.png)

@@ -2,20 +2,23 @@
 <!-- MAKE CHANGES TO THE AnimationInfo INSTANCE ASSOCIATED WITH THIS ANIMATION -->
 
 ## Animation Info
-[![Non-Repetitive](https://img.shields.io/badge/-non%20repetitive-lightgrey.svg)](Repetitive-vs-NonRepetitive)
 
-|Quality|Usage|Default|
-|:-:|:-:|:-:|
-|name|`Splat`||
-|abbr|`SPT`||
-|repetitive|`false`||
-|minimum colors|`1`||
-|unlimited colors|`false`||
-|center|`USED`||
-|delay|`USED`|`5`|
-|direction|`NOTUSED`||
-|distance|`USED`|`whole strip`|
-|spacing|`NOTUSED`||
+|Quality|Value|
+|:-:|:-:|
+|name|`Splat`|
+|abbr|`SPT`|
+|runCountDefault|`1`|
+|minimum colors|`1`|
+|unlimited colors|`false`|
+|dimensionality|`[ONE_DIMENSIONAL, TWO_DIMENSIONAL, THREE_DIMENSIONAL]`|
+|directional|`false`|
+
+|Parameter|Type|Default Value|Description|
+|:-:|:-:|:-:|:-:|
+|interMovementDelay|`Int`|`15`|Delay between movements in the animation|
+|movementPerIteration|`Double`|`10.0`|How far to move during each iteration of the animation|
+|center|`Location`|`Center of all pixels`|The center of the splat|
+|distance|`Distance`|`Enough to encompass all pixels`|How far the splat should reach|
 
 ## Description
 Similar to a [Ripple](Ripple) but the pixels don't fade back.

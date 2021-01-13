@@ -2,23 +2,23 @@
 <!-- MAKE CHANGES TO THE AnimationInfo INSTANCE ASSOCIATED WITH THIS ANIMATION -->
 
 ## Animation Info
-[![Repetitive](https://img.shields.io/badge/-repetitive-blue.svg)](Repetitive-vs-NonRepetitive)
 
-|Quality|Usage|Default|
-|:-:|:-:|:-:|
-|name|`Alternate`||
-|abbr|`ALT`||
-|repetitive|`true`||
-|minimum colors|`2`||
-|unlimited colors|`true`||
-|center|`NOTUSED`||
-|delay|`USED`|`1000`|
-|direction|`NOTUSED`||
-|distance|`NOTUSED`||
-|spacing|`NOTUSED`||
+|Quality|Value|
+|:-:|:-:|
+|name|`Alternate`|
+|abbr|`ALT`|
+|runCountDefault|Endless|
+|minimum colors|`2`|
+|unlimited colors|`true`|
+|dimensionality|`[ONE_DIMENSIONAL, TWO_DIMENSIONAL, THREE_DIMENSIONAL]`|
+|directional|`false`|
+
+|Parameter|Type|Default Value|Description|
+|:-:|:-:|:-:|:-:|
+|alternationPeriod|`Int`|`1000`|Delay in milliseconds between alternations|
 
 ## Description
-Strip alternates* between each color in pCols, delaying delay milliseconds between changes.
+Strip alternates* between each color in colors, delaying `alternationPeriod` milliseconds between changes.
 
 \* alternate may not be the best word because this animation supports more than two colors
 

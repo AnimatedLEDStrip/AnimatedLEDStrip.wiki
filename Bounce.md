@@ -2,25 +2,25 @@
 <!-- MAKE CHANGES TO THE AnimationInfo INSTANCE ASSOCIATED WITH THIS ANIMATION -->
 
 ## Animation Info
-[![Repetitive](https://img.shields.io/badge/-repetitive-blue.svg)](Repetitive-vs-NonRepetitive)
 
-|Quality|Usage|Default|
-|:-:|:-:|:-:|
-|name|`Bounce`||
-|abbr|`BNC`||
-|repetitive|`true`||
-|minimum colors|`1`||
-|unlimited colors|`false`||
-|center|`NOTUSED`||
-|delay|`USED`|`10`|
-|direction|`NOTUSED`||
-|distance|`NOTUSED`||
-|spacing|`NOTUSED`||
+|Quality|Value|
+|:-:|:-:|
+|name|`Bounce`|
+|abbr|`BNC`|
+|runCountDefault|Endless|
+|minimum colors|`1`|
+|unlimited colors|`false`|
+|dimensionality|`[ONE_DIMENSIONAL]`|
+|directional|`false`|
+
+|Parameter|Type|Default Value|Description|
+|:-:|:-:|:-:|:-:|
+|interMovementDelay|`Int`|``|Delay between movements in the pixel run animations|
 
 ## Description
-Similar to [Bounce to Color](Bounce-to-Color) but the pixels at the end of each bounce fade back to their prolonged color after being set from `pCols[0]`.
+Pixel 'bounces' back and forth, with pixels at the end of each bounce fading back to their prolonged color after being set from `colors[0]`.
 
-Note that this animation has a quadratic time complexity, meaning it gets very long very quickly.
+Note that this animation has a quadratic time complexity.
 
 ## [Animation Signature](Animation-Signatures)
 ![Bounce Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/bounce.png)
