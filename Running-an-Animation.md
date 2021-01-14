@@ -36,7 +36,7 @@ AnimationToRunParams()
     .runCount(5)
 ```
 
-### Animation-specific Parameters
+### Animation-Specific Parameters
 
 Each animation can request as many parameters as it wants, as long as those parameters are of type `Int`, `Double`, `String`, `Location`, `Distance`, `Rotation`, or `Equation`.
 See [Creating a New Animation](Creating-a-New-Animation) for more details about how animations specify their parameters.
