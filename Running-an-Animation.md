@@ -20,7 +20,7 @@ There are 6 parameters that are common to all animations:
 - `colors` - A list of [`ColorContainer`s](Using-ColorContainers) for the animation. [See below](#setting-animation-colors) for an explanation about all the ways to set these colors
 - `id` - A string identifying the specific running animation instance. This is set to a random number between 0 and 99999999 if not set
 - `section` - The section of the strip to run the animation on. Leaving this unset or setting it to an empty string will run the animation on the full strip
-- `runCount` - The number of times to run the animation. A negative number will make the animation run until it is manually stopped
+- `runCount` - The number of times to run the animation. A negative number will make the animation run until it is manually stopped. `0` will use the default value for that animation
 - `direction` - Some animations have a specific direction they will appear to travel in. This parameter may be replaced by a `directionParams` map at a later date
 
 To set a common parameter, either set it in the constructor or use an extension method to set it.
