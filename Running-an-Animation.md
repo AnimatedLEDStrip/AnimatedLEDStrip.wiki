@@ -1,64 +1,93 @@
-Animations are run by sending an AnimationData instance to the run method of an AnimatedLEDStrip:
+Animations are run by sending an `AnimationToRunParams` instance to the `startAnimation` method of an `AnimationManager`:
+
+```kt
+val animation = AnimationToRunParams()
+                    .animation("Fireworks")
+                    .addColor(ColorContainer.Green)
+                    .intParam("interMovementDelay", 50)
+
+ledStrip.animationManager.startAnimation(animation)
 ```
-val leds = AnimatedLEDStrip(240, 10)
-val animation = AnimationData()
-                  .animation(Animation.WIPE)
-                  .direction(Direction.FORWARD)
-                  .color(CCGreen)
-leds.run(animation)
+
+## [AnimationToRunParams](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.leds.animationmanagement/-animation-to-run-params/index.html)
+
+The `AnimationToRunParams` class holds information about the animation that will be run including parameters such as the animation's name, the number of times to run the animation, the colors to use, etc.
+
+### Common Parameters
+
+There are 6 parameters that are common to all animations:
+- `animation` - The name of the animation to run. Capitalization, spaces, underscores, hyphens, and parenthesis are removed before trying to identify the animation
+- `colors` - A list of [`ColorContainer`s](Using-ColorContainers) for the animation. [See below](#setting-animation-colors) for an explanation about all the ways to set these colors
+- `id` - A string identifying the specific running animation instance. This is set to a random number between 0 and 99999999 if not set
+- `section` - The section of the strip to run the animation on. Leaving this unset or setting it to an empty string will run the animation on the full strip
+- `runCount` - The number of times to run the animation. A negative number will make the animation run until it is manually stopped
+- `direction` - Some animations have a specific direction they will appear to travel in. This parameter may be replaced by a `directionParams` map at a later date
+
+To set a common parameter, either set it in the constructor or use an extension method to set it.
+
+```kt
+AnimationToRunParams(animation = "Fireworks",
+                     runCount = 5)
+
+// is equivalent to
+
+AnimationToRunParams()
+    .animation("Fireworks")
+    .runCount(5)
 ```
 
-## [AnimationData](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.animationutils/-animation-data/index.html)
-### Animation Parameters
-The `AnimationData` class holds information about the animation that will be run including parameters such as
-color, direction, etc. See individual animation pages for details on which parameters are required, optional, or not used for that animation.
-#### Animation: `Animation` (required)
-The animation that will be run. See the [`Animation`](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.animationutils/-animation/index.html) enum for options.
+### Animation-specific Parameters
 
-#### Color: `MutableList<ColorContainerInterface>`
-A list of the `ColorContainer`s used in the animation.
+Each animation can request as many parameters as it wants, as long as those parameters are of type `Int`, `Double`, `String`, `Location`, `Distance`, `Rotation`, or `Equation`.
+See [Creating a New Animation](Creating-a-New-Animation) for more details about how animations specify their parameters.
+Each parameter is identified by a string.
+Each data type has its own map in an `AnimationToRunParams`, mapping strings to the specified type.
+For example, any integer parameters are set using the `intParams` map.
 
-There are a couple of methods for manipulating the list without directly accessing it:
-- `color()` takes two arguments. The first is a `ColorContainer` (or `PreparedColorContainer`), a `Long` or `Int`, or a hexadecimal `String`. The second is an `Int` representing where in the list it should be added (defaults to 0)
-- `addColor()` takes only the first argument and appends it to the end of the list
+Note that any parameters that the animation didn't explicitly request will be dropped before the animation is run. To know which parameters the specific animation wants, look at the animation's page in this wiki, or look at the `AnimationInfo` instance that defines information about that animation.
+
+To set a parameter, the easiest way is with the `<type>Param()` extension method for that type of data.
+
+```kt
+AnimationToRunParams()
+    .intParam("paramName", 5)
+```
+
+### Setting Animation Colors
+
+There are a few extension methods for adding colors easily:
+- `color(color: Any, index: Int = 0)` takes two arguments. The first is a `ColorContainer` (or `PreparedColorContainer`), a `Long` or `Int`, or a hexadecimal `String`. The second is an `Int` representing where in the list of colors it should be added (defaults to 0). If the list of colors does not include the index requested, ColorContainers (ColorContainer.Black) will be added to fill the gap required to put that color at the requested index
+- `addColor()` and `addColors()` takes only the color argument and appends it to the end of the list
 - `color0()`, `color1()`, `color2()`, `color3()` and `color4()` are shortcuts for setting the first 5 colors
 
-#### Continuous: `Boolean`
-Specifies if an animation will run endlessly until stopped (default = `true`).
+### Creating an `AnimationToRunParams` instance
 
-#### Delay
-The delay to be used in the animation. Usage is animation-dependent but is usually used as the delay between iterations of a loop in the animation.
+An `AnimationToRunParams` instance is created with `AnimationToRunParams()`.
+After creation, you can modify the values stored in the instance before preparing the parameters for starting to run the animation.
+This can be done in one of two ways:
 
-There are three levels of control for delays:
-- For basic control, you can use the `speed: AnimationSpeed` parameter. Speed can be set to `SLOW`, `DEFAULT` or `FAST`, which are 1/2, 1 or 2 times the normal speed, respectively, using the `AnimationSpeed` enum.
-- For a little more control, use the `delayMod: Double` parameter. This allows you to set a multiplier for the default speed of the animation.
-- For fine control, use the `delay: Long` parameter. The exact delay in milliseconds can be set.
-
-#### Direction: `Direction`
-The 'direction' the animation should run. Options are `Direction.FORWARD` (moving away from the signal source) and `Direction.BACKWARD` (moving towards the signal source).
-
-#### Spacing: `Int`
-The spacing used in the animation. Typically the spacing between lit LEDs, such as with the [Multi-Pixel Run](Multi-Pixel-Run)-type animations.
-
-### Creating an AnimationData instance
-An AnimationData instance is created with `AnimationData()`. After creation, you can modify the values stored in the instance before running its animation. This can be done in one of two ways:
 #### Method Chaining
-Every parameter has methods that will set its value and return the AnimationData instance. Thus, method calls can be chained together:
+
+Every parameter has methods that will set its value and return the AnimationToRunParams instance.
+Thus, method calls can be chained together:
+
+```kt
+val animation1 = AnimationToRunParams().animation("Color").addColor(0xFF)
+val animation2 = AnimationToRunParams()
+                     .animation("Ripple")
+                     .color1(ColorContainer.Blue)
+                     .runCount(10)
+                     .doubleParam("movementPerIteration", 5.0)
 ```
-val animation1 = AnimationData().animation(Animation.COLOR).color(0xFF)
-val animation2 = AnimationData()
-                   .animation(Animation.MULTIPIXELRUN)
-                   .color1(CCBlue)
-                   .direction(Direction.FORWARD)
-                   .spacing(5)
-```
+
 #### Property Access
-All parameters are public, thus they can be set as properties:
-```
-val animation3 = AnimationData().apply {
-    animation = Animation.SPARKLE
-    color1 = "0xFFFF"
+
+All parameters are public, thus they can be set after construction:
+
+```kt
+val animation3 = AnimationToRunParams().apply {
+    animation = "Sparkle"
+    section = "sec1"
 }
-animation3.delay = 50
+animation3.runCount = 50
 ```
-**Note: It is recommended to set the animation parameter first, as it is required and used to find default values for delay and spacing when applicable.**
