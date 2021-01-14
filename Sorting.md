@@ -18,7 +18,7 @@
 |interAnimationDelay-Group|`Int`|`1000`|Delay between animations in the group|
 
 ## Description
-
+Runs all of the different sorting animations currently defined.
 
 ## [Animation Signature](Animation-Signatures)
 ![Sorting Signature](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/animation-signatures/sorting.png)
