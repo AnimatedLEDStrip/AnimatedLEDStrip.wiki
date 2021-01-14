@@ -1,7 +1,7 @@
 - [Home](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/wiki)
 - [Running an Animation](Running-an-Animation)
 - [ColorContainers](Using-ColorContainers)
-- [Creating New Animations](Creating-New-Animations)
+- [Creating New Animations](Creating-a-New-Animation)
 - [Repetitive and Non-Repetitive Animations](Repetitive-vs-NonRepetitive)
 - [Prolonged vs Temporary Color](Prolonged-Color-vs-Temporary-Color)
 - [Animation Signatures](Animation-Signatures)
