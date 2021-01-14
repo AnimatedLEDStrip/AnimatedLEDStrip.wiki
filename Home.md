@@ -8,20 +8,27 @@ It was later expanded to support multiple platforms.
 
 ## Overview
 
-### [AnimatedLEDStrip](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.leds/-animated-l-e-d-strip/index.html)
-Handles running animations.
-Allowing concurrency adds many more possibilities for animations and allows multiple animations to be run in parallel on the same strip.
-Animations such as Pixel Marathon, Stack Overflow, Ripple, etc. would not be possible without concurrency.
+### [LEDStrip](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.leds.stripmanagement/-l-e-d-strip/index.html)
 
-### [LEDStrip](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.leds/-l-e-d-strip/index.html)
+Manages all the managers that communicate with the LED strip, run animations, manage sections of the strip, etc.
+
+### [AnimationToRunParams](Running-an-Animation)
+
+Structures how to specify the parameters for a new animation, such as the animation to run, how many times to run it, and many other parameters, including ones specific to the animation being run.
+The parameters in this class are mutable.
+
+### [RunningAnimationParams](Running-an-Animation)
+
+Structure for specifying the parameters used by a currently running animation.
+The parameters in this class are immutable.
+
+### [LEDStripRenderer](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.leds.stripmanagement/-l-e-d-strip-renderer/index.html)
+
 Handles sending data to the LEDs.
-Uses mutexes to prevent pixels from being changed by multiple animations simultaneously.
-
-### [AnimationData](Running-an-Animation)
-Structures how animations are called by defining a way to set parameters such as animation, colors, delay, etc.
+A [NativeLEDStrip](https://animatedledstrip.github.io/device-libraries) handles the translation to the hardware-level communication with the strip using device-specific libraries.
 
 ### [ColorContainer](Using-ColorContainers)
 A structure for holding a set of colors for the whole LED strip.
 
-### [StripInfo](https://github.com/AnimatedLEDStrip/AnimatedLEDStripServer/wiki/Device-Libraries#stripinfo)
+### [StripInfo](https://animatedledstrip.github.io/AnimatedLEDStrip/animatedledstrip-core/animatedledstrip.leds.stripmanagement/-strip-info/index.html)
 A structure for setting properties for creating the LED strip such as number of LEDs, pin, among others.
