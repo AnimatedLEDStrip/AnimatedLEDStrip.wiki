@@ -34,6 +34,7 @@
   - [Ripple](Ripple)
   - [Smooth Chase](Smooth-Chase)
   - [Smooth Fade](Smooth-Fade)
+  - [Sorting](Sorting)
   - [Sparkle](Sparkle)
   - [Sparkle Fade](Sparkle-Fade)
   - [Sparkle to Color](Sparkle-to-Color)
