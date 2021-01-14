@@ -36,7 +36,7 @@ AnimationParameter("paramName", "Param description", default)
 ### Animation Parameter Types
 
 There are seven different types for animation parameters, but only three are types that are part of the language (`Int`, `Double`, `String`).
-The other three are specially created for animations.
+The other four are specially created for animations.
 These include:
 - `Location`
 - `Distance`
