@@ -2,7 +2,6 @@
 - [Running an Animation](Running-an-Animation)
 - [ColorContainers](Using-ColorContainers)
 - [Creating a New Animation](Creating-a-New-Animation)
-- [Repetitive and Non-Repetitive Animations](Repetitive-vs-NonRepetitive)
 - [Prolonged vs Temporary Color](Prolonged-Color-vs-Temporary-Color)
 - [Animation Signatures](Animation-Signatures)
 - [Emulation](Emulation)
