@@ -2,7 +2,7 @@
 - [Running an Animation](Running-an-Animation)
 - [ColorContainers](Using-ColorContainers)
 - [Creating a New Animation](Creating-a-New-Animation)
-- [Prolonged vs Temporary Color](Prolonged-Color-vs-Temporary-Color)
+- [Pixel Colors](Pixel-Colors)
 - [Animation Signatures](Animation-Signatures)
 - [Emulation](Emulation)
 
