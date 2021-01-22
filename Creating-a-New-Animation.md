@@ -14,7 +14,6 @@ These details include:
 - `minimumColors` - How many [colors](Using-ColorContainers) your animation requires, at a minimum
 - `unlimitedColors` - Whether your animation can handle more than the minimum number of colors you require. Animations like this include [Alternate](Alternate) and [Fireworks](Fireworks)
 - `dimensionality` - This specifies what dimensions your animation works in. This is a set of `Dimensionality`s, which you can create using `Dimensionality.oneDimensional` or `Dimensionality.anyDimensional`, among others. Examples of one-dimensional animations include [Bounce](Bounce) or [Cat Toy](Cat-Toy). Examples of animations that work in all dimensions include [Alternate](Alternate), [Ripple](Ripple) and [Sparkle](Sparkle).
-- `directional` - If true, then the animation would like to know which 'direction' it should appear to move in. This will likely be replaced by a `directionParams` list at a later date
 - `intParams` - A list of [integer parameters](#animation-specific-parameters) that your animation will use
 - `doubleParams` - A list of [double parameters](#animation-specific-parameters) that your animation will use
 - `stringParams` - A list of [string parameters](#animation-specific-parameters) that your animation will use
@@ -64,8 +63,10 @@ All `DegreesRotation`s are converted to `RadiansRotation`s when the parameters f
 
 #### `Equation`
 
-An `Equation` parameter specifies coefficients for x, y and z in an equation.
-No animation uses this yet, and this may change once one does.
+An `Equation` parameter specifies coefficients for x in an equation.
+Each coefficient corresponds to the term with the degree equal to its index in the coefficients list.
+For example, `Equation(5.0, 3.3, 1.3, 0.0, 2.4)` represents the equation `2.4x^4 + 1.3x^2 + 3.3x + 5.0`.
+Animations such as [Pixel Run](Pixel-Run) use this to determine what line the pixel will follow.
 
 ### Example `AnimationInfo`
 
@@ -79,8 +80,7 @@ Animation.AnimationInfo(
     runCountDefault = -1,
     minimumColors = 1,
     unlimitedColors = true,
-    dimensionality = Dimensionality.oneDimensional,
-    directional = false,
+    dimensionality = Dimensionality.anyDimensional,
     intParams = listOf(AnimationParameter("interMovementDelay",
                                           "Delay between movements in the ripple animation",
                                           30),
@@ -101,9 +101,10 @@ Animation.AnimationInfo(
 A defined animation is an animation that modifies the LED strip or runs specific sub-animations.
 Examples include [Sparkle](Sparkle), which modifies the strip directly, or [Cat Toy](Cat-Toy), which runs [Pixel Run](Pixel-Run) animations between specific start and end points.
 
-Any definition of a Defined Animation requires two parts, an [`AnimationInfo` instance](#animationinfo), and a lambda with the actual animation logic that will be run.
+Any definition of a `DefinedAnimation` requires two parts, an [`AnimationInfo` instance](#animationinfo), and a lambda with the actual animation logic that will be run.
 
-This lambda is passed three arguments: an `AnimationManager` instance, which is handling the running of that animation, a `RunningAnimationParams` instance, with the parameters for the animation, and a `CoroutineScope` instance, in case the animation starts child coroutines that aren't full animations (e.g. [Sparkle](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/src/commonMain/kotlin/animatedledstrip/animations/predefined/sparkle.kt))
+This lambda is passed three arguments: an `AnimationManager` instance, which is handling the running of that animation, a `RunningAnimationParams` instance, with the parameters for the animation, and a `CoroutineScope` instance, in case the animation starts subanimations or child coroutines that aren't full animations (e.g. [Sparkle](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/src/commonMain/kotlin/animatedledstrip/animations/predefined/sparkle.kt)).
+This scope should be used for all child coroutines because it allows the full animation to be canceled all at once by [canceling the parent coroutine](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/-job/index.html) that created the `CoroutineScope`.
 
 ### Example Defined Animation
 
@@ -121,7 +122,6 @@ val sparkle = DefinedAnimation(
         minimumColors = 1,
         unlimitedColors = false,
         dimensionality = Dimensionality.anyDimensional,
-        directional = false,
         intParams = listOf(AnimationParameter("sparkleDuration", "Length of sparkle", 50),
                            AnimationParameter("maxDelayBeforeSparkle",
                                               "Maximum amount of time before a pixel will sparkle",
@@ -156,7 +156,10 @@ The difference between an animation group like [Sorting Animations](Sorting-Anim
 An animation group can come in one of two types, ordered (`OrderedAnimationGroup`) or randomized (`RandomizedAnimationGroup`).
 
 When the animation group is constructed, it will take all the parameters that are requested by the animations listed and add them to its own requested parameters, with suffixes denoting which parameters are used by which animation.
+It also adds `postAnimationDelay` and `animationDuration` parameters for each animation.
 It can also have its own parameters in addition to those of the listed animations.
+
+If the `animationDuration` parameter for the specific animation is set to a non-negative value, then the animation will be run in a [`withTimeoutOrNull`](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/with-timeout-or-null.html) block that will cancel the animation if it doesn't complete before the timeout expires.
 
 ### Example Animation Group
 
@@ -168,8 +171,7 @@ val sortingAnimations = RandomizedAnimationGroup(
                                         runCountDefault = -1,
                                         minimumColors = 1,
                                         unlimitedColors = false,
-                                        dimensionality = Dimensionality.oneDimensional,
-                                        directional = false),
+                                        dimensionality = Dimensionality.oneDimensional),
     animationList = listOf("Bubble Sort",
                            "Heap Sort",
                            "Merge Sort Parallel",
@@ -192,4 +194,4 @@ Adding a new animation to the library has a few steps.
 
 - Create a file in either [`animations/predefined`](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/tree/master/src/commonMain/kotlin/animatedledstrip/animations/predefined) (if creating a `DefinedAnimation`) or [`animations/predefinedgroups`](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/tree/master/src/commonMain/kotlin/animatedledstrip/animations/predefinedgroups) (if creating an animation group). This file should be named with the name of the animation in snake case
 - Create a `val` with your animation
-- Add your animation to the `predefinedAnimations` list in [`DefineAnimations.kt`](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/src/commonMain/kotlin/animatedledstrip/animations/DefineAnimations.kt). This is done so all animations are loaded when the program starts
+- Add your animation to the `predefinedAnimations` list or `predefinedGroups` list in [`DefineAnimations.kt`](https://github.com/AnimatedLEDStrip/AnimatedLEDStrip/blob/master/src/commonMain/kotlin/animatedledstrip/animations/DefineAnimations.kt) (depending on if it is an animation or a group). This is done so all animations are loaded when the program starts. The lists are separate so the animations the groups need are defined before the group needs information about them.
